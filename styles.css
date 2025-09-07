@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav {
+  background: #000000;
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: left;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  font-size: 18px;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+
+.page1, .page2, .page3, .page4, .page5 {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.page1 {
+  background: url("pexels-pixabay-40547.jpg");
+  background-size: cover;
+  color: white;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.page1 h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.page1 p {
+  font-size: 20px;
+ 
+}
+
+.page2 {
+  background: #f9f9f9;
+}
+
+.page2 h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+
+.page3 {
+  background: #fff;
+}
+
+.page3 h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+.page3 img {
+  width: 300px;
+  height: 200px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+
+.page4 h2 {
+  margin: 10px;
+  font-size: 24px;
+  color: #333;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 15px;
+}
+
+form input,form textarea {
+  padding: 12px;
+  border: 1px  #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  padding: 12px;
+  background: #333;
+  color: white;
+  border-radius: 6px;
+}
+
+form button:hover {
+  background-color: #ffcc00;
+  color: black;
+}
+
+  
